@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: nginx
-          image: ghcr.io/benzoslav/demo-app:sha-9ae85b5
+          image: ghcr.io/benzoslav/demo-app:sha-3b82303
           ports:
             - containerPort: 80
 ---
